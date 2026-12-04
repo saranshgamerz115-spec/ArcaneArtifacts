@@ -2,15 +2,13 @@ name: ArcaneArtifacts
 version: 1.0.0
 main: com.arcaneartifacts.ArcaneArtifacts
 api-version: '1.21'
+description: A survival-friendly collection of non-combat magic utility artifacts.
 author: ArcaneArtifacts
-description: Custom magical artifacts plugin
-
 commands:
-  artifact:
-    description: Give magical artifacts
-    usage: /artifact give <player>
-
+  arcane:
+    description: ArcaneArtifacts command
+    usage: /arcane help
 permissions:
   arcaneartifacts.admin:
-    description: Allows giving artifacts
+    description: Allows staff to give artifacts
     default: op
