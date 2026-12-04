@@ -1,0 +1,16 @@
+name: ArcaneArtifacts
+version: 1.0.0
+main: com.arcaneartifacts.ArcaneArtifacts
+api-version: '1.21'
+author: ArcaneArtifacts
+description: Custom magical artifacts plugin
+
+commands:
+  artifact:
+    description: Give magical artifacts
+    usage: /artifact give <player>
+
+permissions:
+  arcaneartifacts.admin:
+    description: Allows giving artifacts
+    default: op
